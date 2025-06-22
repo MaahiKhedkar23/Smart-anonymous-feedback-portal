@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animated Feedback Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Animated grid background */
+    .grid-bg {
+      background-image: linear-gradient(90deg, #181818 1px, transparent 1px),
+                        linear-gradient(#181818 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .glow:hover {
+      background-color: #ff0000;
+      transition: background-color 0s;
+    }
+  </style>
+</head>
+<body class="bg-black text-white grid-bg min-h-screen flex items-center justify-center ">
+  <div class="flex flex-col items-center text-center space-y-6 backdrop-blur-lg bg-[#121212]/60 px-10 py-10 rounded-2xl shadow-2xl shadow-black">
+    <h1 class="text-4xl font-bold text-red-500 mb-6">Anonymous Feedback Portal</h1>
+    
+    <div class="space-y-4 w-full">
+      <a href="/user"
+         class="block w-full bg-[#1a1a1a] hover:bg-red-600 transition text-white py-3 rounded-lg text-lg font-medium glow">
+         Give Feedback
+      </a>
+      <a href="/admin"
+         class="block w-full bg-[#1a1a1a] hover:bg-red-600 transition text-white py-3 rounded-lg text-lg font-medium glow">
+         View Feedbacks
+      </a>
+    </div>
+
+    <p class="text-gray-400 text-sm mt-8">© 2025 | Designed with ❤️</p>
+  </div>
+</body>
+</html>

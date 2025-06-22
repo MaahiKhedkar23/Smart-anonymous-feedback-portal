@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-black text-white">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit Feedback</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-cover bg-center"
+      style="background-image: url('/static/bg1.jpg');">
+
+
+<div id="feedback-form" class="bg-zinc-900 p-10 rounded-2xl shadow-2xl w-1/2 h-1/2 max-w-3xl">
+
+
+
+    <h2 class="text-xl font-semibold text-center mb-4 text-red-500">Submit Feedback</h2>
+    
+    <form id="form" class="space-y-4">
+      <textarea name="message"
+        placeholder="Enter your feedback..."
+        required
+        rows="4"
+        class="w-full p-3 rounded bg-zinc-800 border border-zinc-700 focus:outline-none focus:ring-2 focus:ring-red-500 text-white placeholder-gray-400"></textarea>
+      
+      <button type="submit"
+        class="w-full py-2 bg-red-600 hover:bg-red-700 transition rounded font-semibold text-white">
+        Submit
+      </button>
+    </form>
+  </div>
+
+  <!-- Thank You Message -->
+  <div id="thankyou-message" class="hidden bg-zinc-900 p-10 rounded-2xl shadow-2xl w-1/2 max-w-3xl text-center">
+
+    <h2 class="text-xl font-semibold mb-4 text-green-400">Thanks! We appreciate your feedback.</h2>
+    <p class="mb-6 text-gray-300">Your opinion helps us improve.</p>
+    <a href="/admin">
+      <button class="px-4 py-2 bg-red-600 hover:bg-red-700 rounded text-white font-semibold">
+        View Other Feedbacks
+      </button>
+    </a>
+  </div>
+
+  <!-- Script -->
+  <script src="/static/feedback.js"></script>
+</body>
+</html>
