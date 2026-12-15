@@ -151,7 +151,15 @@ const LandingPage = () => {
             AI-driven analysis for actionable improvements.
           </p>
 
-          <div className="flex gap-4 justify-center">
+          <div className="flex flex-wrap gap-4 justify-center">
+            <Button
+              size="lg"
+              variant="outline"
+              onClick={() => navigate("/feedback")}
+              className="text-lg px-8 py-6 border-white/20 text-white hover:border-emerald-300 hover:text-emerald-300"
+            >
+              Submit Feedback
+            </Button>
             <Button
               size="lg"
               onClick={() => navigate("/create")}

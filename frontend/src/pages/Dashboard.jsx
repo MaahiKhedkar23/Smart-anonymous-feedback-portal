@@ -39,6 +39,9 @@ const Dashboard = () => {
             <span className="text-xl font-bold text-slate-900">FeedbackAI</span>
           </div>
           <div className="flex gap-3">
+            <Button variant="outline" onClick={() => navigate('/admin/feedback')}>
+              Feedback Triage
+            </Button>
             <Button onClick={() => navigate('/create')} className="bg-blue-600 hover:bg-blue-700">
               <Plus className="w-4 h-4 mr-2" />
               New Form

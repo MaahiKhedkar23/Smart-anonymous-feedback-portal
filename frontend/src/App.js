@@ -7,6 +7,8 @@ import CreateForm from './pages/CreateForm';
 import FormBuilder from './pages/FormBuilder';
 import ViewForm from './pages/ViewForm';
 import PublicForm from './pages/PublicForm';   // <-- ADD THIS
+import FeedbackPage from './pages/FeedbackPage';
+import AdminFeedbackDashboard from './pages/AdminFeedbackDashboard';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import { Toaster } from './components/ui/sonner';
@@ -31,6 +33,8 @@ function App() {
           <Route path="/" element={<LandingPage />} />
           <Route path="/login" element={<Login setAuth={setIsAuthenticated} />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/feedback" element={<FeedbackPage />} />
+          <Route path="/admin/feedback" element={<AdminFeedbackDashboard />} />
 
           {/* PUBLIC FORM PAGE - NOT PROTECTED */}
           <Route path="/f/:formId" element={<PublicForm />} />  {/* <-- FIX */}
